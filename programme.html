@@ -23,12 +23,12 @@ title: Programme
             Salle : {{ session.room }}
           </p>
 
-          <!-- TODO : parcourir les communications de la session -->
-
-          <div class="border-top pt-2 mt-2">
-            <!-- TODO : afficher le titre de la communication -->
-            <!-- TODO : retrouver et afficher l'intervenant -->
-          </div>
+          {% for talk in session.talks %}
+            <div class="border-top pt-2 mt-2">
+              <!-- TODO : afficher le titre de la communication -->
+              <!-- TODO : retrouver et afficher l'intervenant -->
+            </div>
+          {% endfor %}
 
         </div>
       </div>
