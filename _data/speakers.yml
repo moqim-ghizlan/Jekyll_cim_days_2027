@@ -1,3 +1,10 @@
+- id: ghizlan-moqim
+  name: "Ghizlan Moqim"
+  affiliation: "Université Lumière Lyon 2"
+  role: "Full stack developer"
+  topic: "Développement web et applications multimédias"
+  bio: "Il travaille sur la création d'applications web interactives et immersives."
+
 - id: alice-martin
   name: "Alice Martin"
   affiliation: "Laboratoire LIRIS"
