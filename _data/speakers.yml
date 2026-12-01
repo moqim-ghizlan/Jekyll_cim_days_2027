@@ -1,3 +1,10 @@
+- id: test-speaker
+  name: "Test Speaker"
+  affiliation: "Test University"
+  role: "Test Role"
+  topic: "Test Topic"
+  bio: "Test bio for the speaker."
+
 - id: ghizlan-moqim
   name: "Ghizlan Moqim"
   affiliation: "Université Lumière Lyon 2"
