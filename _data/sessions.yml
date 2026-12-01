@@ -42,3 +42,12 @@
   talks:
     - title: "Projets image et multimédia du Master CIM"
       speaker: claire-durand
+
+- time: "15:30"
+  end: "16:00"
+  title: "Applications web immersives"
+  room: "Salle C204"
+  kind: "atelier"
+  talks:
+    - title: "Créer une expérience web interactive"
+      speaker: ghizlan-moqim
