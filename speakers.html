@@ -15,11 +15,7 @@ title: Intervenants
 <section class="container py-5">
   <div class="row g-3">
     {% for speaker in site.data.speakers %}
-    <ul>
-      <li><span>name : </span><span>{{ speaker.name }}</span></li>
-      <li><span>affiliation : </span><span>{{ speaker.affiliation }}</span></li>
-      <li><span>role : </span><span>{{ speaker.role }}</span></li>
-    </ul>
+      {% include speaker-card.html speaker=speaker %}
     {% endfor %}
   </div>
 </section>
