@@ -13,6 +13,10 @@ body { color: #243247; background: #f7f9fc; }
 .session-card { padding: 1.25rem; margin-bottom: 1rem; }
 .session-time { color: var(--cim-blue); font-weight: 800; font-variant-numeric: tabular-nums; }
 .kind-badge { background: var(--cim-pale); color: var(--cim-blue); }
+.kind-badge.kind-pleniere { background: #e7f1ff; color: #2366b1; }
+.kind-badge.kind-atelier { background: #e5f5ec; color: #237a45; }
+.kind-badge.kind-pause { background: #eef0f2; color: #56616d; }
+.kind-badge.kind-demo { background: #f0eaff; color: #6842a6; }
 .btn-cim { background: var(--cim-blue); color: white; border: 0; }
 .btn-cim:hover { background: var(--cim-navy); color: white; }
 .page-header { background: var(--cim-pale); padding: 3rem 0; }
