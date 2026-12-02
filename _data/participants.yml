@@ -1,0 +1,15 @@
+- name: "Ghizlan Moqim"
+  affiliation: "Université Lumière Lyon 2"
+  role: "Full stack developer"
+
+- name: "Alice Martin"
+  affiliation: "Laboratoire LIRIS"
+  role: "Maîtresse de conférences"
+
+- name: "Karim Benali"
+  affiliation: "Studio PixelLab"
+  role: "Ingénieur R&D"
+
+- name: "Claire Durand"
+  affiliation: "Université Lumière Lyon 2"
+  role: "Enseignante-chercheuse"
